@@ -1,6 +1,6 @@
 # Customer Churn Analysis
 Predicts which telecom customers are likely to leave, with a SQL-backed KPI dashboard.
-
+**Live Demo:** https://customer-churn-analysis-8snjtuz2shhpxksdevyuq.streamlit.app
 **Data:** IBM Telco Customer Churn sample dataset (7,043 customers).
 **Stack:** Python, SQL (SQLite), Pandas, Scikit-learn, Streamlit.
 
